@@ -9,10 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@emotion/cache": "^11.14.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@hookform/resolvers": "^7.0.20",
     "@mui/material": "^9.6.0",
+    "@mui/material-nextjs": "^9.6.0",
     "axios": "^1.22.0",
     "mongoose": "^9.13.5",
     "next": "16.4.5",
